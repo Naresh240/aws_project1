@@ -1,6 +1,0 @@
-{
-    key: dev1,
-    key: dev2,
-    key: dev3,
-    key: dev4
-}
